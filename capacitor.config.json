@@ -1,0 +1,27 @@
+{
+  "appId": "com.trainerjerry.app",
+  "appName": "Trainer Jerry",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "iosMockSSL": false,
+    "allowNavigation": [
+      "192.168.*.*",
+      "10.0.2.2",
+      "localhost",
+      "*.supabase.co",
+      "accounts.google.com",
+      "*.googleapis.com",
+      "api.groq.com",
+      "api.openai.com",
+      "api.edamam.com",
+      "api.spoonacular.com",
+      "openlibrary.org",
+      "archive.org"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true,
+    "useLegacyBridge": false
+  }
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Trainer Jerry</string>
+    <string name="title_activity_main">Trainer Jerry</string>
+    <string name="package_name">com.trainerjerry.app</string>
+    <string name="custom_url_scheme">com.trainerjerry.app</string>
+</resources>

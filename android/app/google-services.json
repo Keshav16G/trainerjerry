@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "826670584532",
+    "project_id": "trainerjerry-d3bde",
+    "storage_bucket": "trainerjerry-d3bde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826670584532:android:a808db979330e25c15a141",
+        "android_client_info": {
+          "package_name": "com.trainerjerry.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUX_vmW1l1ItZ51WeCQzDstxMfW61_gr0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

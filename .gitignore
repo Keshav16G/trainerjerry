@@ -1,0 +1,32 @@
+# Environment — never commit API keys
+.env
+*.env
+.env.local
+.env.production
+
+# Android build outputs
+android/app/build/
+android/build/
+android/.gradle/
+*.apk
+*.aab
+
+# Node
+node_modules/
+npm-debug.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# BUG 1 FIX: Explicitly exclude server .env at all nesting levels
+server/.env
+server/**/.env
+
+# Android secrets - never commit API keys
+android/app/src/main/res/values/secrets.xml
